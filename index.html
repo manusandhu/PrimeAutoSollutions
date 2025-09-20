@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Service</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" />
+</head>
+<body>
+    <header class="header">
+    <div class="logo">
+      <img src="Vintage Retro Automotive Garage Service Badge Logo.png" style="border-radius: 100%;">Car Service</a>
+    </div>
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Toggle navigation">
+        ☰
+      </button>
+    </nav>
+  </header>
+
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>Welcome to Premium Car Service You Can Trust</h1>
+    <ul class="key-points">
+      <li>>Expert technicians with decades of experience.</li>
+      <li>>Top-notch services tailored to your car’s needs.</li>
+      <li>>Reliable and transparent service process.</li>
+    </ul>
+    <button class="book-btn" onclick="location.href='#booking'">Book Appointment</button>
+  </div>
+</section>
+
+  <!--card-->
+
+  <section id="services" class="services">
+    <h2 class="services-title">SERVICES</h2>
+    <div class="services-container">
+      <div class="service-card">
+        <div class="service-content">
+          <h3>General Repairs</h3>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-content">
+          <h3>Oil Changes</h3>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-content">
+          <h3>Brake Repairs</h3>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-content">
+          <h3>Tire Replacement</h3>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-content">
+          <h3>Engine Diagnostics</h3>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-content">
+          <h3>Automatic Cars Servicing</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- about us-->
+  <section id="about" class="about-us">
+    <h2>ABOUT US</h2>
+  
+    <!-- Box Container -->
+    <div class="boxes">
+      <!-- First Box: Brief History -->
+      <div class="box" id="box1">
+        <h3>Brief History of My Business</h3>
+        <p>Serving car owners since 1990, we have built a reputation for providing top-quality repair services. Our team is dedicated to ensuring your car runs smoothly, with the highest standards in the industry.</p>
+      </div>
+      
+      <!-- Second Box: Build Trust -->
+      <div class="box" id="box2">
+        <h3>Build Trust with Customers</h3>
+        <p>Our customers are at the heart of everything we do. Through reliability, transparency, and great customer service, we’ve earned the trust of countless car owners.</p>
+      </div>
+      
+      <!-- Third Box: Why Choose Us -->
+      <div class="box" id="box3">
+        <h3>Why Choose Us?</h3>
+        <p>Our team of expert mechanics, state-of-the-art equipment, and commitment to quality make us the best choice for your car repair needs. We treat every car like it's our own.</p>
+      </div>
+    </div>
+  
+    <!-- Mission Statement Box -->
+    <div class="mission-box">
+      <p>We ensure your car gets the best care!</p>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+<section id="testimonials" class="testimonials">
+    <h2 class="testimonials-title">TESTIMONIALS</h2>
+    <div class="testimonials-container">
+      <div class="testimonial-card">
+        <div class="testimonial-image">
+          <img src="smiling-businessman-face-portrait-wearing-suit.jpg" alt="Customer 1">
+        </div>
+        <div class="testimonial-content">
+          <p class="testimonial-feedback">"The service was outstanding! My car has never run so smoothly. Highly recommend!"</p>
+          <h4 class="customer-name">Ajay Singh</h4>
+          <p class="customer-location">Sirsa</p>
+        </div>
+      </div>
+  
+      <div class="testimonial-card">
+        <div class="testimonial-image">
+          <img src="young-pretty-model-is-smiling.jpg" alt="Customer 2">
+        </div>
+        <div class="testimonial-content">
+          <p class="testimonial-feedback">"Exceptional experience! The team was professional, and the repairs were done on time. Definitely my go-to garage!"</p>
+          <h4 class="customer-name">Rashmi Kaur</h4>
+          <p class="customer-location">Hisar</p>
+        </div>
+      </div>
+  
+      <div class="testimonial-card">
+        <div class="testimonial-image">
+          <img src="profile.jpg" alt="Customer 3">
+        </div>
+        <div class="testimonial-content">
+          <p class="testimonial-feedback">"Fantastic service! I trust them with all my car repairs. The best in the business!"</p>
+          <h4 class="customer-name">Mahesh Thakur</h4>
+          <p class="customer-location">Ambala</p>
+        </div>
+      </div>
+  
+      <div class="testimonial-card">
+        <div class="testimonial-image">
+          <img src="poiuytre.jpg" alt="Customer 4">
+        </div>
+        <div class="testimonial-content">
+          <p class="testimonial-feedback">"Fast, reliable, and affordable. I’m extremely satisfied with the work they did on my car!"</p>
+          <h4 class="customer-name">PK Khurana</h4>
+          <p class="customer-location">Tohana</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Section -->
+<section id="booking" class="booking">
+    <h2 class="booking-title">BOOKING</h2>
+    <div class="booking-container">
+      <form class="booking-form">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        </div>
+        <div class="form-group">
+          <label for="contact-number">Contact Number</label>
+          <input type="tel" id="contact-number" name="contact-number" placeholder="Enter your contact number" required>
+        </div>
+        <div class="form-group">
+          <label for="service-type">Service Type</label>
+          <select id="service-type" name="service-type" required>
+            <option value="" disabled selected>Select service type</option>
+            <option value="general-repair">General Repair</option>
+            <option value="oil-change">Oil Change</option>
+            <option value="brake-repair">Brake Repair</option>
+            <option value="tire-replacement">Tire Replacement</option>
+            <option value="engine-diagnostics">Engine Diagnostics</option>
+            <option value="automatic-servicing">Automatic Servicing</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="appointment-date">Date</label>
+          <input type="date" id="appointment-date" name="appointment-date" required>
+        </div>
+        <div class="form-group">
+          <label for="appointment-time">Time</label>
+          <input type="time" id="appointment-time" name="appointment-time" required>
+        </div>
+        <div class="form-group">
+          <label for="comments">Additional Comments</label>
+          <textarea id="comments" name="comments" placeholder="Enter any additional comments" rows="4"></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Submit</button>
+      </form>
+    </div>
+  </section>
+
+  
+  
+<!-- Contact Us Section -->
+<section id="contact" class="contact-us">
+    <h2 class="contact-title">CONTACT US</h2>
+    <div class="contact-info">
+      <div class="contact-item">
+        <h3>Our Address:</h3>
+        <p>Automobile Market, Fatehabad, Haryana</p>
+      </div>
+      <div class="contact-item">
+        <h3>Phone:</h3>
+        <p>+91 870-8007071</p>
+      </div>
+      <div class="contact-item">
+        <h3>Email:</h3>
+        <p>manpreet123@gmail.com</p>
+      </div>
+    </div>
+    
+    <div class="contact-info-container">
+      <div class="contact-form-container">
+        <h3>Get In Touch</h3>
+        <form action="#" method="POST">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" placeholder="Enter your message" required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Submit</button>
+        </form>
+      </div>
+  
+      <div class="google-map-container">
+        <h3>Our Location</h3>
+        <!-- Embed Google Map iframe -->
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1769.0221304618718!2d75.55141340423995!3d29.542032704695183!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3907cdb93ff6eb5f%3A0x8a12e8e46c94f876!2sAutomobile%20Market%2C%20Fatehabad%2C%20Haryana!5e0!3m2!1sen!2sin!4v1609335731510!5m2!1sen!2sin"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+  
+
+
+<!-- Footer Section -->
+<footer>
+  <div class="footer-container">
+    <!-- Logo and Description -->
+    <div class="footer-left">
+      <img src="Vintage Retro Automotive Garage Service Badge Logo.png" style="border-radius:100%"alt="Sandhu Motor Garage Logo" class="footer-logo">
+      <p>Your trusted car repair partner since 1990.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-center">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!-- Follow Us -->
+    <div class="footer-right">
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="footer-bottom">
+    <p>&copy; 2024 Car services . All rights reserved.</p>
+  </div>
+</footer>
+
+  
+
+  
+</body>
+<script>
+   
+const hamburger = document.querySelector('.hamburger');
+const navLinks = document.querySelector('.nav-links');
+hamburger.addEventListener('click', () => {
+  
+  navLinks.classList.toggle('active');
+  hamburger.classList.toggle('open');
+});
+
+</script>
+</html>
